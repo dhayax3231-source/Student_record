@@ -14,8 +14,8 @@ python main.py
 - main.py: Contains the menu and application operations.
 - data.json: Stores student and course information.
 ## Student Details
-Name: Your Name
-Roll Number: Your Roll Number
+Name: DHAYANANDH D
+Roll Number: 2403713810421029
 ## Technology Used
 - Python
 - JSON
