@@ -1,0 +1,56 @@
+{
+  "students": [
+    {
+      "id": 3,
+      "name": "Abi",
+      "age": 20,
+      "courses": [
+        "tamil"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "gokul",
+      "age": 20,
+      "courses": [
+        "Python"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Dhayanandh D",
+      "age": 20,
+      "courses": [
+        "java"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "name": "Python",
+      "students": [
+        4
+      ]
+    },
+    {
+      "id": 2,
+      "name": "java",
+      "students": [
+        5
+      ]
+    },
+    {
+      "id": 3,
+      "name": "tamil",
+      "students": [
+        3
+      ]
+    },
+    {
+      "id": 4,
+      "name": "english",
+      "students": []
+    }
+  ]
+}
